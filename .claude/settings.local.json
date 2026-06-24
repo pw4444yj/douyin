@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\pw444\\\\Downloads\\\\어시스턴트\\\\0624\"; $env:APIFY_TOKEN=\"test_placeholder\"; npx next build 2>&1 | Select-Object -Last 20)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
